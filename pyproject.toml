@@ -1,0 +1,18 @@
+[project]
+name = "advance-rag"
+version = "0.2.0"
+description = "Advanced RAG system with hybrid search, reranking, and query expansion"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "streamlit>=1.38.0",
+    "chromadb>=0.5.0",
+    "sentence-transformers>=3.0.0",
+    "PyPDF2>=3.0.0",
+    "python-docx>=1.1.0",
+    "requests>=2.32.0",
+    "python-multipart>=0.0.9",
+    "rank-bm25>=0.2.2",
+]
