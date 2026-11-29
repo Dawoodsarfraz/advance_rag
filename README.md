@@ -1,6 +1,6 @@
-# Naive RAG
+# Advance RAG
 
-A simple Retrieval-Augmented Generation system using FastAPI, Streamlit, ChromaDB, and Ollama.
+Advance Retrieval-Augmented Generation system using FastAPI, Streamlit, ChromaDB, and Ollama.
 
 ## Prerequisites
 
