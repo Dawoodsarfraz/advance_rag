@@ -38,3 +38,4 @@ Visit http://localhost:8000/docs for interactive Swagger UI.
 Upload: File -> Parse -> Chunk -> Embed -> Store in ChromaDB
 Query:  Question -> Embed -> Retrieve top-k chunks -> LLM generates answer
 ```
+![Final Output](naive_rag.png)
